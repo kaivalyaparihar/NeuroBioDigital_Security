@@ -1,0 +1,1620 @@
+[
+    {
+        "timestamp": "2026-04-28T23:52:54.454035",
+        "domains_active": [
+            "neuro",
+            "digital"
+        ],
+        "neuro_score": 71,
+        "bio_score": 12,
+        "digital_score": 82,
+        "final_score": 69,
+        "risk_level": "HIGH",
+        "attack_type": "Neuro-Digital Hijacking",
+        "confidence_score": 0.558,
+        "correlation_reason": "Simultaneous neural signal interference and digital system breach indicating coordinated cyber-physical attack.",
+        "recommended_action": "ELEVATED: Increase monitoring frequency. Restrict access to affected domains. Prepare incident response standby.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:52:54.614071",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 53,
+        "digital_score": 88,
+        "final_score": 86,
+        "risk_level": "CRITICAL",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.5,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "URGENT: Initiate biological containment protocol. Quarantine affected data stores. Alert biosecurity team.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:52:54.752929",
+        "domains_active": [
+            "neuro",
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 70,
+        "bio_score": 52,
+        "digital_score": 81,
+        "final_score": 100,
+        "risk_level": "CRITICAL",
+        "attack_type": "Unified Multi-Domain Assault",
+        "confidence_score": 0.705,
+        "correlation_reason": "Full-spectrum compromise across all three domains representing the highest threat classification.",
+        "recommended_action": "IMMEDIATE: Isolate all affected systems. Initiate full biometric quarantine. Activate emergency incident response team. Preserve all telemetry for forensic analysis.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:52:55.663033",
+        "domains_active": [],
+        "neuro_score": 10,
+        "bio_score": 11,
+        "digital_score": 38,
+        "final_score": 21,
+        "risk_level": "LOW",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.593,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:53:07.116586",
+        "domains_active": [],
+        "neuro_score": 24,
+        "bio_score": 12,
+        "digital_score": 39,
+        "final_score": 26,
+        "risk_level": "LOW",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.604,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:53:18.992895",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 10,
+        "bio_score": 60,
+        "digital_score": 8,
+        "final_score": 24,
+        "risk_level": "LOW",
+        "attack_type": "Bio-Sequence Injection",
+        "confidence_score": 0.538,
+        "correlation_reason": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:53:19.847664",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 9,
+        "bio_score": 61,
+        "digital_score": 6,
+        "final_score": 23,
+        "risk_level": "LOW",
+        "attack_type": "Bio-Sequence Injection",
+        "confidence_score": 0.503,
+        "correlation_reason": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-04-28T23:53:31.176551",
+        "domains_active": [],
+        "neuro_score": 9,
+        "bio_score": 16,
+        "digital_score": 24,
+        "final_score": 17,
+        "risk_level": "LOW",
+        "attack_type": "None",
+        "confidence_score": 0.556,
+        "correlation_reason": "No cross-domain correlation detected. System operational parameters nominal.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-04-28T23:53:43.756504",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 25,
+        "bio_score": 62,
+        "digital_score": 18,
+        "final_score": 33,
+        "risk_level": "MEDIUM",
+        "attack_type": "Bio-Sequence Injection",
+        "confidence_score": 0.497,
+        "correlation_reason": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:53:55.719447",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 9,
+        "bio_score": 59,
+        "digital_score": 87,
+        "final_score": 88,
+        "risk_level": "CRITICAL",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.478,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "URGENT: Initiate biological containment protocol. Quarantine affected data stores. Alert biosecurity team.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:54:08.072767",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 24,
+        "bio_score": 64,
+        "digital_score": 73,
+        "final_score": 88,
+        "risk_level": "CRITICAL",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.589,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "URGENT: Initiate biological containment protocol. Quarantine affected data stores. Alert biosecurity team.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:54:34.773361",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 11,
+        "bio_score": 63,
+        "digital_score": 44,
+        "final_score": 55,
+        "risk_level": "MEDIUM",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.563,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:54:37.949620",
+        "domains_active": [],
+        "neuro_score": 24,
+        "bio_score": 11,
+        "digital_score": 8,
+        "final_score": 13,
+        "risk_level": "LOW",
+        "attack_type": "None",
+        "confidence_score": 0.598,
+        "correlation_reason": "No cross-domain correlation detected. System operational parameters nominal.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:54:43.174958",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 24,
+        "bio_score": 57,
+        "digital_score": 68,
+        "final_score": 82,
+        "risk_level": "CRITICAL",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.629,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "URGENT: Initiate biological containment protocol. Quarantine affected data stores. Alert biosecurity team.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:54:56.908150",
+        "domains_active": [],
+        "neuro_score": 10,
+        "bio_score": 12,
+        "digital_score": 39,
+        "final_score": 22,
+        "risk_level": "LOW",
+        "attack_type": "None",
+        "confidence_score": 0.627,
+        "correlation_reason": "No cross-domain correlation detected. System operational parameters nominal.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:55:07.736319",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 10,
+        "bio_score": 54,
+        "digital_score": 35,
+        "final_score": 33,
+        "risk_level": "MEDIUM",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.578,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-04-28T23:55:19.746518",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 23,
+        "bio_score": 13,
+        "digital_score": 89,
+        "final_score": 46,
+        "risk_level": "MEDIUM",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.519,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-04-28T23:55:31.875347",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 9,
+        "bio_score": 11,
+        "digital_score": 68,
+        "final_score": 33,
+        "risk_level": "MEDIUM",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.527,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-04-28T23:55:43.976068",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 23,
+        "bio_score": 53,
+        "digital_score": 65,
+        "final_score": 78,
+        "risk_level": "HIGH",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.594,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "ELEVATED: Increase monitoring frequency. Restrict access to affected domains. Prepare incident response standby.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:55:55.969266",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 9,
+        "bio_score": 15,
+        "digital_score": 72,
+        "final_score": 36,
+        "risk_level": "MEDIUM",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.529,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:56:07.925916",
+        "domains_active": [],
+        "neuro_score": 10,
+        "bio_score": 8,
+        "digital_score": 20,
+        "final_score": 13,
+        "risk_level": "LOW",
+        "attack_type": "None",
+        "confidence_score": 0.578,
+        "correlation_reason": "No cross-domain correlation detected. System operational parameters nominal.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:56:19.699930",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 56,
+        "digital_score": 53,
+        "final_score": 65,
+        "risk_level": "HIGH",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.573,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "ELEVATED: Increase monitoring frequency. Restrict access to affected domains. Prepare incident response standby.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:56:38.889389",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 15,
+        "digital_score": 53,
+        "final_score": 28,
+        "risk_level": "LOW",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.551,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-04-28T23:57:00.184913",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 9,
+        "bio_score": 9,
+        "digital_score": 49,
+        "final_score": 25,
+        "risk_level": "LOW",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.54,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:57:07.247358",
+        "domains_active": [],
+        "neuro_score": 9,
+        "bio_score": 14,
+        "digital_score": 7,
+        "final_score": 9,
+        "risk_level": "LOW",
+        "attack_type": "None",
+        "confidence_score": 0.552,
+        "correlation_reason": "No cross-domain correlation detected. System operational parameters nominal.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:57:19.681407",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 10,
+        "bio_score": 55,
+        "digital_score": 7,
+        "final_score": 22,
+        "risk_level": "LOW",
+        "attack_type": "Bio-Sequence Injection",
+        "confidence_score": 0.475,
+        "correlation_reason": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-04-28T23:57:31.726032",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 56,
+        "digital_score": 55,
+        "final_score": 66,
+        "risk_level": "HIGH",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.543,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "ELEVATED: Increase monitoring frequency. Restrict access to affected domains. Prepare incident response standby.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:57:43.775392",
+        "domains_active": [],
+        "neuro_score": 10,
+        "bio_score": 8,
+        "digital_score": 34,
+        "final_score": 19,
+        "risk_level": "LOW",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.53,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:57:55.725744",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 53,
+        "digital_score": 42,
+        "final_score": 57,
+        "risk_level": "MEDIUM",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.53,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:58:07.656253",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 24,
+        "bio_score": 11,
+        "digital_score": 73,
+        "final_score": 39,
+        "risk_level": "MEDIUM",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.534,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-04-28T23:58:19.756900",
+        "domains_active": [],
+        "neuro_score": 10,
+        "bio_score": 17,
+        "digital_score": 26,
+        "final_score": 18,
+        "risk_level": "LOW",
+        "attack_type": "None",
+        "confidence_score": 0.582,
+        "correlation_reason": "No cross-domain correlation detected. System operational parameters nominal.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:58:31.758448",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 10,
+        "bio_score": 66,
+        "digital_score": 24,
+        "final_score": 32,
+        "risk_level": "MEDIUM",
+        "attack_type": "Bio-Sequence Injection",
+        "confidence_score": 0.535,
+        "correlation_reason": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-04-28T23:58:43.698100",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 65,
+        "digital_score": 45,
+        "final_score": 64,
+        "risk_level": "HIGH",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.528,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "ELEVATED: Increase monitoring frequency. Restrict access to affected domains. Prepare incident response standby.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:58:56.036964",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 24,
+        "bio_score": 13,
+        "digital_score": 57,
+        "final_score": 33,
+        "risk_level": "MEDIUM",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.558,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-04-28T23:59:08.211614",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 55,
+        "digital_score": 57,
+        "final_score": 67,
+        "risk_level": "HIGH",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.543,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "ELEVATED: Increase monitoring frequency. Restrict access to affected domains. Prepare incident response standby.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-28T23:59:39.386932",
+        "domains_active": [],
+        "neuro_score": 10,
+        "bio_score": 16,
+        "digital_score": 31,
+        "final_score": 20,
+        "risk_level": "LOW",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.58,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-29T00:00:38.935575",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 10,
+        "bio_score": 58,
+        "digital_score": 17,
+        "final_score": 27,
+        "risk_level": "LOW",
+        "attack_type": "Bio-Sequence Injection",
+        "confidence_score": 0.524,
+        "correlation_reason": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-29T00:01:39.044194",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 9,
+        "bio_score": 10,
+        "digital_score": 56,
+        "final_score": 28,
+        "risk_level": "LOW",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.543,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-04-29T00:02:39.211840",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 55,
+        "digital_score": 83,
+        "final_score": 84,
+        "risk_level": "CRITICAL",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.508,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "URGENT: Initiate biological containment protocol. Quarantine affected data stores. Alert biosecurity team.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-29T00:16:57.722225",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 9,
+        "bio_score": 64,
+        "digital_score": 18,
+        "final_score": 29,
+        "risk_level": "LOW",
+        "attack_type": "Bio-Sequence Injection",
+        "confidence_score": 0.518,
+        "correlation_reason": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-29T00:23:26.454435",
+        "domains_active": [],
+        "neuro_score": 9,
+        "bio_score": 14,
+        "digital_score": 7,
+        "final_score": 9,
+        "risk_level": "LOW",
+        "attack_type": "None",
+        "confidence_score": 0.553,
+        "correlation_reason": "No cross-domain correlation detected. System operational parameters nominal.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-29T00:23:26.958898",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 9,
+        "bio_score": 9,
+        "digital_score": 87,
+        "final_score": 40,
+        "risk_level": "MEDIUM",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.469,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-04-29T00:23:27.909142",
+        "domains_active": [
+            "neuro",
+            "bio"
+        ],
+        "neuro_score": 72,
+        "bio_score": 61,
+        "digital_score": 6,
+        "final_score": 50,
+        "risk_level": "MEDIUM",
+        "attack_type": "Cognitive Signal Injection",
+        "confidence_score": 0.516,
+        "correlation_reason": "Neuro-bio synchronization anomaly suggesting synthetic cognitive manipulation via biological vectors.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-29T00:23:28.621235",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 9,
+        "bio_score": 57,
+        "digital_score": 7,
+        "final_score": 22,
+        "risk_level": "LOW",
+        "attack_type": "Bio-Sequence Injection",
+        "confidence_score": 0.503,
+        "correlation_reason": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-29T00:23:29.105656",
+        "domains_active": [
+            "neuro",
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 70,
+        "bio_score": 65,
+        "digital_score": 84,
+        "final_score": 100,
+        "risk_level": "CRITICAL",
+        "attack_type": "Unified Multi-Domain Assault",
+        "confidence_score": 0.733,
+        "correlation_reason": "Full-spectrum compromise across all three domains representing the highest threat classification.",
+        "recommended_action": "IMMEDIATE: Isolate all affected systems. Initiate full biometric quarantine. Activate emergency incident response team. Preserve all telemetry for forensic analysis.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-29T00:23:29.562567",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 9,
+        "bio_score": 53,
+        "digital_score": 85,
+        "final_score": 84,
+        "risk_level": "CRITICAL",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.528,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "URGENT: Initiate biological containment protocol. Quarantine affected data stores. Alert biosecurity team.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-29T00:23:30.002715",
+        "domains_active": [
+            "neuro",
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 70,
+        "bio_score": 64,
+        "digital_score": 86,
+        "final_score": 100,
+        "risk_level": "CRITICAL",
+        "attack_type": "Unified Multi-Domain Assault",
+        "confidence_score": 0.79,
+        "correlation_reason": "Full-spectrum compromise across all three domains representing the highest threat classification.",
+        "recommended_action": "IMMEDIATE: Isolate all affected systems. Initiate full biometric quarantine. Activate emergency incident response team. Preserve all telemetry for forensic analysis.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-04-29T00:23:43.674495",
+        "domains_active": [],
+        "neuro_score": 9,
+        "bio_score": 14,
+        "digital_score": 37,
+        "final_score": 21,
+        "risk_level": "LOW",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.623,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-29T00:24:00.766547",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 10,
+        "bio_score": 61,
+        "digital_score": 38,
+        "final_score": 36,
+        "risk_level": "MEDIUM",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.577,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-29T00:27:13.235070",
+        "domains_active": [],
+        "neuro_score": 10,
+        "bio_score": 10,
+        "digital_score": 7,
+        "final_score": 8,
+        "risk_level": "LOW",
+        "attack_type": "None",
+        "confidence_score": 0.618,
+        "correlation_reason": "No cross-domain correlation detected. System operational parameters nominal.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-04-29T00:29:09.367353",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 9,
+        "bio_score": 20,
+        "digital_score": 60,
+        "final_score": 32,
+        "risk_level": "MEDIUM",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.541,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T10:19:35.013573",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 57,
+        "digital_score": 60,
+        "final_score": 70,
+        "risk_level": "HIGH",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.539,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "ELEVATED: Increase monitoring frequency. Restrict access to affected domains. Prepare incident response standby.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T10:21:10.119985",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 10,
+        "bio_score": 56,
+        "digital_score": 9,
+        "final_score": 23,
+        "risk_level": "LOW",
+        "attack_type": "Bio-Sequence Injection",
+        "confidence_score": 0.483,
+        "correlation_reason": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T10:21:10.686633",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 11,
+        "bio_score": 13,
+        "digital_score": 81,
+        "final_score": 39,
+        "risk_level": "MEDIUM",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.484,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-05-02T10:21:11.276798",
+        "domains_active": [
+            "neuro"
+        ],
+        "neuro_score": 72,
+        "bio_score": 12,
+        "digital_score": 6,
+        "final_score": 27,
+        "risk_level": "LOW",
+        "attack_type": "Neuro Signal Anomaly",
+        "confidence_score": 0.471,
+        "correlation_reason": "Single-domain anomaly detected in neuro domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T10:21:11.749085",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 10,
+        "bio_score": 62,
+        "digital_score": 8,
+        "final_score": 24,
+        "risk_level": "LOW",
+        "attack_type": "Bio-Sequence Injection",
+        "confidence_score": 0.476,
+        "correlation_reason": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-05-02T10:21:12.226361",
+        "domains_active": [
+            "neuro",
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 70,
+        "bio_score": 59,
+        "digital_score": 83,
+        "final_score": 100,
+        "risk_level": "CRITICAL",
+        "attack_type": "Unified Multi-Domain Assault",
+        "confidence_score": 0.703,
+        "correlation_reason": "Full-spectrum compromise across all three domains representing the highest threat classification.",
+        "recommended_action": "IMMEDIATE: Isolate all affected systems. Initiate full biometric quarantine. Activate emergency incident response team. Preserve all telemetry for forensic analysis.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T10:21:12.838977",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 68,
+        "digital_score": 85,
+        "final_score": 91,
+        "risk_level": "CRITICAL",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.538,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "URGENT: Initiate biological containment protocol. Quarantine affected data stores. Alert biosecurity team.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T10:21:13.855304",
+        "domains_active": [
+            "neuro",
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 70,
+        "bio_score": 62,
+        "digital_score": 86,
+        "final_score": 100,
+        "risk_level": "CRITICAL",
+        "attack_type": "Unified Multi-Domain Assault",
+        "confidence_score": 0.749,
+        "correlation_reason": "Full-spectrum compromise across all three domains representing the highest threat classification.",
+        "recommended_action": "IMMEDIATE: Isolate all affected systems. Initiate full biometric quarantine. Activate emergency incident response team. Preserve all telemetry for forensic analysis.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T12:59:49.248673",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 19,
+        "digital_score": 44,
+        "final_score": 26,
+        "risk_level": "LOW",
+        "attack_type": "Log-Based Intrusion",
+        "confidence_score": 0.601,
+        "correlation_reason": "Single-domain anomaly detected in digital domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T13:01:41.608419",
+        "domains_active": [],
+        "neuro_score": 10,
+        "bio_score": 11,
+        "digital_score": 9,
+        "final_score": 9,
+        "risk_level": "LOW",
+        "attack_type": "None",
+        "confidence_score": 0.624,
+        "correlation_reason": "No cross-domain correlation detected. System operational parameters nominal.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T13:32:06.853269",
+        "domains_active": [],
+        "neuro_score": 10,
+        "bio_score": 5,
+        "digital_score": 8,
+        "final_score": 7,
+        "risk_level": "LOW",
+        "attack_type": "None",
+        "confidence_score": 0.61,
+        "correlation_reason": "No cross-domain correlation detected. System operational parameters nominal.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T13:32:07.022416",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 13,
+        "digital_score": 83,
+        "final_score": 40,
+        "risk_level": "MEDIUM",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.514,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T13:32:07.216115",
+        "domains_active": [
+            "neuro"
+        ],
+        "neuro_score": 70,
+        "bio_score": 16,
+        "digital_score": 7,
+        "final_score": 28,
+        "risk_level": "LOW",
+        "attack_type": "Neuro Signal Anomaly",
+        "confidence_score": 0.481,
+        "correlation_reason": "Single-domain anomaly detected in neuro domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-05-02T13:32:07.426394",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 9,
+        "bio_score": 49,
+        "digital_score": 10,
+        "final_score": 21,
+        "risk_level": "LOW",
+        "attack_type": "Bio-Sequence Injection",
+        "confidence_score": 0.464,
+        "correlation_reason": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-05-02T13:32:07.577150",
+        "domains_active": [
+            "neuro",
+            "digital"
+        ],
+        "neuro_score": 70,
+        "bio_score": 10,
+        "digital_score": 90,
+        "final_score": 72,
+        "risk_level": "HIGH",
+        "attack_type": "Neuro-Digital Hijacking",
+        "confidence_score": 0.507,
+        "correlation_reason": "Simultaneous neural signal interference and digital system breach indicating coordinated cyber-physical attack.",
+        "recommended_action": "ELEVATED: Increase monitoring frequency. Restrict access to affected domains. Prepare incident response standby.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T13:32:07.752841",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 9,
+        "bio_score": 55,
+        "digital_score": 83,
+        "final_score": 83,
+        "risk_level": "CRITICAL",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.503,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "URGENT: Initiate biological containment protocol. Quarantine affected data stores. Alert biosecurity team.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T13:32:07.934214",
+        "domains_active": [
+            "neuro",
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 71,
+        "bio_score": 62,
+        "digital_score": 87,
+        "final_score": 100,
+        "risk_level": "CRITICAL",
+        "attack_type": "Unified Multi-Domain Assault",
+        "confidence_score": 0.75,
+        "correlation_reason": "Full-spectrum compromise across all three domains representing the highest threat classification.",
+        "recommended_action": "IMMEDIATE: Isolate all affected systems. Initiate full biometric quarantine. Activate emergency incident response team. Preserve all telemetry for forensic analysis.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T16:54:26.719359",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 23,
+        "bio_score": 12,
+        "digital_score": 65,
+        "final_score": 36,
+        "risk_level": "MEDIUM",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.579,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T16:55:14.954989",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 9,
+        "bio_score": 54,
+        "digital_score": 6,
+        "final_score": 21,
+        "risk_level": "LOW",
+        "attack_type": "Bio-Sequence Injection",
+        "confidence_score": 0.531,
+        "correlation_reason": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T16:55:15.687571",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 13,
+        "digital_score": 83,
+        "final_score": 40,
+        "risk_level": "MEDIUM",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.536,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T16:55:16.186694",
+        "domains_active": [
+            "neuro"
+        ],
+        "neuro_score": 70,
+        "bio_score": 10,
+        "digital_score": 7,
+        "final_score": 26,
+        "risk_level": "LOW",
+        "attack_type": "Neuro Signal Anomaly",
+        "confidence_score": 0.505,
+        "correlation_reason": "Single-domain anomaly detected in neuro domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-05-02T16:55:16.696062",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 9,
+        "bio_score": 61,
+        "digital_score": 7,
+        "final_score": 23,
+        "risk_level": "LOW",
+        "attack_type": "Bio-Sequence Injection",
+        "confidence_score": 0.471,
+        "correlation_reason": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-05-02T16:55:17.185093",
+        "domains_active": [
+            "neuro",
+            "digital"
+        ],
+        "neuro_score": 70,
+        "bio_score": 14,
+        "digital_score": 83,
+        "final_score": 70,
+        "risk_level": "HIGH",
+        "attack_type": "Neuro-Digital Hijacking",
+        "confidence_score": 0.522,
+        "correlation_reason": "Simultaneous neural signal interference and digital system breach indicating coordinated cyber-physical attack.",
+        "recommended_action": "ELEVATED: Increase monitoring frequency. Restrict access to affected domains. Prepare incident response standby.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T16:55:17.705904",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 61,
+        "digital_score": 90,
+        "final_score": 91,
+        "risk_level": "CRITICAL",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.517,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "URGENT: Initiate biological containment protocol. Quarantine affected data stores. Alert biosecurity team.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T16:55:18.137720",
+        "domains_active": [
+            "neuro",
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 69,
+        "bio_score": 55,
+        "digital_score": 85,
+        "final_score": 100,
+        "risk_level": "CRITICAL",
+        "attack_type": "Unified Multi-Domain Assault",
+        "confidence_score": 0.71,
+        "correlation_reason": "Full-spectrum compromise across all three domains representing the highest threat classification.",
+        "recommended_action": "IMMEDIATE: Isolate all affected systems. Initiate full biometric quarantine. Activate emergency incident response team. Preserve all telemetry for forensic analysis.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:00:03.398174",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 10,
+        "bio_score": 61,
+        "digital_score": 33,
+        "final_score": 34,
+        "risk_level": "MEDIUM",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.578,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:00:06.471673",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 25,
+        "bio_score": 63,
+        "digital_score": 43,
+        "final_score": 61,
+        "risk_level": "HIGH",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.638,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "ELEVATED: Increase monitoring frequency. Restrict access to affected domains. Prepare incident response standby.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:00:08.966391",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 60,
+        "digital_score": 71,
+        "final_score": 69,
+        "risk_level": "HIGH",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.63,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "ELEVATED: Increase monitoring frequency. Restrict access to affected domains. Prepare incident response standby.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-05-02T17:23:26.037202",
+        "domains_active": [],
+        "neuro_score": 9,
+        "bio_score": 13,
+        "digital_score": 8,
+        "final_score": 9,
+        "risk_level": "LOW",
+        "attack_type": "None",
+        "confidence_score": 0.648,
+        "correlation_reason": "No cross-domain correlation detected. System operational parameters nominal.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:23:26.580193",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 9,
+        "digital_score": 81,
+        "final_score": 38,
+        "risk_level": "MEDIUM",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.54,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-05-02T17:23:27.016606",
+        "domains_active": [
+            "neuro",
+            "bio"
+        ],
+        "neuro_score": 69,
+        "bio_score": 63,
+        "digital_score": 5,
+        "final_score": 41,
+        "risk_level": "MEDIUM",
+        "attack_type": "Cognitive Signal Injection",
+        "confidence_score": 0.549,
+        "correlation_reason": "Neuro-bio synchronization anomaly suggesting synthetic cognitive manipulation via biological vectors.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-05-02T17:23:27.403026",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 9,
+        "bio_score": 61,
+        "digital_score": 8,
+        "final_score": 24,
+        "risk_level": "LOW",
+        "attack_type": "Bio-Sequence Injection",
+        "confidence_score": 0.534,
+        "correlation_reason": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-05-02T17:23:27.850332",
+        "domains_active": [
+            "neuro",
+            "digital"
+        ],
+        "neuro_score": 70,
+        "bio_score": 11,
+        "digital_score": 78,
+        "final_score": 66,
+        "risk_level": "HIGH",
+        "attack_type": "Neuro-Digital Hijacking",
+        "confidence_score": 0.58,
+        "correlation_reason": "Simultaneous neural signal interference and digital system breach indicating coordinated cyber-physical attack.",
+        "recommended_action": "ELEVATED: Increase monitoring frequency. Restrict access to affected domains. Prepare incident response standby.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:23:28.253148",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 51,
+        "digital_score": 80,
+        "final_score": 80,
+        "risk_level": "HIGH",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.542,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "ELEVATED: Increase monitoring frequency. Restrict access to affected domains. Prepare incident response standby.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:23:28.641891",
+        "domains_active": [
+            "neuro",
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 71,
+        "bio_score": 67,
+        "digital_score": 90,
+        "final_score": 100,
+        "risk_level": "CRITICAL",
+        "attack_type": "Unified Multi-Domain Assault",
+        "confidence_score": 0.801,
+        "correlation_reason": "Full-spectrum compromise across all three domains representing the highest threat classification.",
+        "recommended_action": "IMMEDIATE: Isolate all affected systems. Initiate full biometric quarantine. Activate emergency incident response team. Preserve all telemetry for forensic analysis.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:23:32.212854",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 10,
+        "bio_score": 69,
+        "digital_score": 9,
+        "final_score": 27,
+        "risk_level": "LOW",
+        "attack_type": "Bio-Sequence Injection",
+        "confidence_score": 0.569,
+        "correlation_reason": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:23:32.672975",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 53,
+        "digital_score": 84,
+        "final_score": 73,
+        "risk_level": "HIGH",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.561,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "ELEVATED: Increase monitoring frequency. Restrict access to affected domains. Prepare incident response standby.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-05-02T17:23:33.051350",
+        "domains_active": [
+            "neuro"
+        ],
+        "neuro_score": 70,
+        "bio_score": 9,
+        "digital_score": 6,
+        "final_score": 26,
+        "risk_level": "LOW",
+        "attack_type": "Neuro Signal Anomaly",
+        "confidence_score": 0.558,
+        "correlation_reason": "Single-domain anomaly detected in neuro domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:23:33.420058",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 10,
+        "bio_score": 58,
+        "digital_score": 7,
+        "final_score": 23,
+        "risk_level": "LOW",
+        "attack_type": "Bio-Sequence Injection",
+        "confidence_score": 0.534,
+        "correlation_reason": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:23:33.784627",
+        "domains_active": [
+            "neuro",
+            "digital"
+        ],
+        "neuro_score": 70,
+        "bio_score": 9,
+        "digital_score": 81,
+        "final_score": 67,
+        "risk_level": "HIGH",
+        "attack_type": "Neuro-Digital Hijacking",
+        "confidence_score": 0.575,
+        "correlation_reason": "Simultaneous neural signal interference and digital system breach indicating coordinated cyber-physical attack.",
+        "recommended_action": "ELEVATED: Increase monitoring frequency. Restrict access to affected domains. Prepare incident response standby.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:23:34.170452",
+        "domains_active": [
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 9,
+        "bio_score": 47,
+        "digital_score": 88,
+        "final_score": 83,
+        "risk_level": "CRITICAL",
+        "attack_type": "Bio-Digital Breach",
+        "confidence_score": 0.521,
+        "correlation_reason": "Biological pathogen signature matched with unauthorized digital access suggesting bio-data exfiltration.",
+        "recommended_action": "URGENT: Initiate biological containment protocol. Quarantine affected data stores. Alert biosecurity team.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:23:34.528948",
+        "domains_active": [
+            "neuro",
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 70,
+        "bio_score": 62,
+        "digital_score": 86,
+        "final_score": 100,
+        "risk_level": "CRITICAL",
+        "attack_type": "Unified Multi-Domain Assault",
+        "confidence_score": 0.782,
+        "correlation_reason": "Full-spectrum compromise across all three domains representing the highest threat classification.",
+        "recommended_action": "IMMEDIATE: Isolate all affected systems. Initiate full biometric quarantine. Activate emergency incident response team. Preserve all telemetry for forensic analysis.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:25:18.438811",
+        "domains_active": [
+            "neuro",
+            "bio",
+            "digital"
+        ],
+        "neuro_score": 72,
+        "bio_score": 56,
+        "digital_score": 85,
+        "final_score": 100,
+        "risk_level": "CRITICAL",
+        "attack_type": "Unified Multi-Domain Assault",
+        "confidence_score": 0.75,
+        "correlation_reason": "Full-spectrum compromise across all three domains representing the highest threat classification.",
+        "recommended_action": "IMMEDIATE: Isolate all affected systems. Initiate full biometric quarantine. Activate emergency incident response team. Preserve all telemetry for forensic analysis.",
+        "trend": "INCREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:25:56.211367",
+        "domains_active": [
+            "neuro"
+        ],
+        "neuro_score": 70,
+        "bio_score": 14,
+        "digital_score": 5,
+        "final_score": 27,
+        "risk_level": "LOW",
+        "attack_type": "Neuro Signal Anomaly",
+        "confidence_score": 0.563,
+        "correlation_reason": "Single-domain anomaly detected in neuro domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:26:04.046198",
+        "domains_active": [
+            "neuro"
+        ],
+        "neuro_score": 69,
+        "bio_score": 12,
+        "digital_score": 6,
+        "final_score": 26,
+        "risk_level": "LOW",
+        "attack_type": "Neuro Signal Anomaly",
+        "confidence_score": 0.562,
+        "correlation_reason": "Single-domain anomaly detected in neuro domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:26:10.519207",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 5,
+        "digital_score": 82,
+        "final_score": 37,
+        "risk_level": "MEDIUM",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.524,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:26:17.533719",
+        "domains_active": [
+            "digital"
+        ],
+        "neuro_score": 10,
+        "bio_score": 9,
+        "digital_score": 85,
+        "final_score": 39,
+        "risk_level": "MEDIUM",
+        "attack_type": "Multi-Modal Deepfake Attack",
+        "confidence_score": 0.504,
+        "correlation_reason": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+        "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+        "trend": "STABLE"
+    },
+    {
+        "timestamp": "2026-05-02T17:26:17.925062",
+        "domains_active": [
+            "bio"
+        ],
+        "neuro_score": 10,
+        "bio_score": 63,
+        "digital_score": 5,
+        "final_score": 23,
+        "risk_level": "LOW",
+        "attack_type": "Bio-Sequence Injection",
+        "confidence_score": 0.466,
+        "correlation_reason": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+        "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+        "trend": "DECREASING"
+    },
+    {
+        "timestamp": "2026-05-02T17:26:18.317586",
+        "domains_active": [
+            "neuro",
+            "digital"
+        ],
+        "neuro_score": 70,
+        "bio_score": 10,
+        "digital_score": 82,
+        "final_score": 68,
+        "risk_level": "HIGH",
+        "attack_type": "Neuro-Digital Hijacking",
+        "confidence_score": 0.514,
+        "correlation_reason": "Simultaneous neural signal interference and digital system breach indicating coordinated cyber-physical attack.",
+        "recommended_action": "ELEVATED: Increase monitoring frequency. Restrict access to affected domains. Prepare incident response standby.",
+        "trend": "INCREASING"
+    }
+]

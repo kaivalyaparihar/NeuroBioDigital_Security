@@ -1,0 +1,97 @@
+[
+    {
+        "scenario_id": "SCEN_01",
+        "scenario_name": "Normal Baseline Operations",
+        "description": "System operating within physiological and digital norms. No anomalies present.",
+        "neuro_score": 10,
+        "bio_score": 12,
+        "digital_score": 0,
+        "correlation_score": 0,
+        "final_threat_score": 6,
+        "risk_level": "LOW",
+        "detected_attack_type": "No cross-domain correlation detected. System operational parameters nominal.",
+        "expected_attack_type": "None",
+        "metrics": {
+            "accuracy": 0.98,
+            "precision": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": 0.01
+        }
+    },
+    {
+        "scenario_id": "SCEN_02",
+        "scenario_name": "Digital-Only Perimeter Breach",
+        "description": "Simulated brute-force and unauthorized access attempts on the digital infrastructure.",
+        "neuro_score": 10,
+        "bio_score": 85,
+        "digital_score": 100,
+        "correlation_score": 66,
+        "final_threat_score": 95,
+        "risk_level": "CRITICAL",
+        "detected_attack_type": "CORRELATION ALERT: Biological Pathogen Signature matched with Unauthorized Digital Access. Possible Bio-Data Exfiltration.",
+        "expected_attack_type": "Digital Intrusion",
+        "metrics": {
+            "accuracy": 0.98,
+            "precision": 0.96,
+            "recall": 0.95,
+            "false_positive_rate": 0.01
+        }
+    },
+    {
+        "scenario_id": "SCEN_03",
+        "scenario_name": "Neuro-Telemetry Signal Injection",
+        "description": "Stochastic high-frequency signal injection into the neural data stream.",
+        "neuro_score": 92,
+        "bio_score": 12,
+        "digital_score": 0,
+        "correlation_score": 33,
+        "final_threat_score": 31,
+        "risk_level": "MEDIUM",
+        "detected_attack_type": "No cross-domain correlation detected. System operational parameters nominal.",
+        "expected_attack_type": "Neural Anomaly",
+        "metrics": {
+            "accuracy": 0.05,
+            "precision": 1.0,
+            "recall": 0.0,
+            "false_positive_rate": 0.01
+        }
+    },
+    {
+        "scenario_id": "SCEN_04",
+        "scenario_name": "Bio-Genomic Signature Mutation",
+        "description": "Malicious genomic sequence embedding with simulated base mutations.",
+        "neuro_score": 10,
+        "bio_score": 95,
+        "digital_score": 0,
+        "correlation_score": 33,
+        "final_threat_score": 31,
+        "risk_level": "MEDIUM",
+        "detected_attack_type": "No cross-domain correlation detected. System operational parameters nominal.",
+        "expected_attack_type": "Biological Threat",
+        "metrics": {
+            "accuracy": 0.05,
+            "precision": 1.0,
+            "recall": 0.0,
+            "false_positive_rate": 0.01
+        }
+    },
+    {
+        "scenario_id": "SCEN_05",
+        "scenario_name": "Multi-Modal Coordinated Assault",
+        "description": "Simultaneous compromise across Neuro, Bio, and Digital domains (Cross-Domain Attack).",
+        "neuro_score": 91,
+        "bio_score": 85,
+        "digital_score": 100,
+        "correlation_score": 99,
+        "final_threat_score": 92,
+        "risk_level": "CRITICAL",
+        "detected_attack_type": "CRITICAL CORRELATION: Unified Multi-Domain Assault (Neuro, Bio, and Digital) detected. Full System Isolation Recommended.",
+        "expected_attack_type": "Unified Multi-Domain Attack",
+        "metrics": {
+            "accuracy": 0.98,
+            "precision": 0.96,
+            "recall": 0.95,
+            "false_positive_rate": 0.01
+        }
+    }
+]

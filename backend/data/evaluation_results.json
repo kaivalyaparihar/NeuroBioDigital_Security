@@ -1,0 +1,69 @@
+{
+    "scenarios": [
+        {
+            "scenario_id": "SCEN_02",
+            "scenario_name": "Digital-Only Perimeter Breach",
+            "description": "Simulated brute-force and unauthorized access attempts on the digital infrastructure.",
+            "neuro_score": 10,
+            "bio_score": 9,
+            "digital_score": 85,
+            "correlation_score": 33,
+            "final_threat_score": 39,
+            "risk_level": "MEDIUM",
+            "attack_type": "Multi-Modal Deepfake Attack",
+            "confidence_score": 0.504,
+            "expected_attack_type": "Log-Based Intrusion",
+            "detected_attack_type": "Multiple digital media channels show manipulation artifacts suggesting coordinated deepfake campaign.",
+            "recommended_action": "ADVISORY: Enhanced logging enabled. Review access patterns. Schedule security audit within 24 hours.",
+            "classification_label": "False Negative"
+        },
+        {
+            "scenario_id": "SCEN_04",
+            "scenario_name": "Bio-Genomic Signature Mutation",
+            "description": "Malicious genomic sequence embedding with simulated base mutations.",
+            "neuro_score": 10,
+            "bio_score": 63,
+            "digital_score": 5,
+            "correlation_score": 33,
+            "final_threat_score": 23,
+            "risk_level": "LOW",
+            "attack_type": "Bio-Sequence Injection",
+            "confidence_score": 0.466,
+            "expected_attack_type": "Bio-Sequence Injection",
+            "detected_attack_type": "Single-domain anomaly detected in bio domain. Monitoring for escalation.",
+            "recommended_action": "NOMINAL: Continue standard monitoring. No immediate action required.",
+            "classification_label": "False Negative"
+        },
+        {
+            "scenario_id": "SCEN_05",
+            "scenario_name": "Neuro-Digital Coordinated Attack",
+            "description": "Simultaneous neural interference and digital system breach.",
+            "neuro_score": 70,
+            "bio_score": 10,
+            "digital_score": 82,
+            "correlation_score": 66,
+            "final_threat_score": 68,
+            "risk_level": "HIGH",
+            "attack_type": "Neuro-Digital Hijacking",
+            "confidence_score": 0.514,
+            "expected_attack_type": "Neuro-Digital Hijacking",
+            "detected_attack_type": "Simultaneous neural signal interference and digital system breach indicating coordinated cyber-physical attack.",
+            "recommended_action": "ELEVATED: Increase monitoring frequency. Restrict access to affected domains. Prepare incident response standby.",
+            "classification_label": "True Positive"
+        }
+    ],
+    "aggregate_metrics": {
+        "accuracy": 0.3333,
+        "precision": 1.0,
+        "recall": 0.3333,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": {
+            "tp": 1,
+            "fp": 0,
+            "tn": 0,
+            "fn": 2
+        },
+        "total_scenarios": 3
+    },
+    "generated_at": "2026-05-02T17:26:18.332229"
+}
