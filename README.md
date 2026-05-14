@@ -86,5 +86,4 @@ Combining ML (Isolation Forest) with statistical methods (Z-Score) reduces false
 *   **Advanced ML**: Implementation of RNNs for deeper temporal anomaly detection.
 
 ---
-**Author**: Senior Research Team | NBDS Project
-**License**: MIT Research Prototype
+**Author**: Kaivalya Parihar
